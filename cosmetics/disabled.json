@@ -1,5 +1,5 @@
 {
 	"$schema": "./disabled.schema.json",
 	"version": 1,
-	"disabled": false
+	"disabled": true
 }
